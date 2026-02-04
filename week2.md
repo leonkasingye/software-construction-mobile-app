@@ -10,9 +10,3 @@ A real-world situation: Legacy banking or healthcare systems often suffer from t
 
 
 
-**4 . How code reviews improve both sofftware quality and developer skilss.**
-
-Code reviews improve software quality by identifying bugs, logical errors, and security issues early, when they are easier and cheaper to fix. They ensure that the code follows agreed coding standards and design rules, which makes the system more consistent and easier to maintain. Reviews also encourage better code structure and clearer logic, reducing technical debt and making future updates safer. In addition, they increase shared understanding of the codebase, so the project does not depend on one person alone.
-
-Code reviews also improve developer skills. Feedback from reviewers helps developers learn better coding practices and avoid repeating mistakes. By reviewing others’ code, developers are exposed to new ideas and different ways of solving problems. The process strengthens problem-solving and design thinking, as developers must explain and justify their decisions. It also improves communication skills and builds confidence over time.
-
